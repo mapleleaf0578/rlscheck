@@ -28,6 +28,9 @@
     .links { display: flex; gap: 18px; flex-wrap: wrap; }
     .btn { display: inline-block; margin-top: 14px; padding: 11px 20px; border-radius: 10px; background: #10b981; color: #052e16; font-weight: 700; font-size: 14.5px; text-decoration: none; }
     .btn:hover { background: #34d399; text-decoration: none; }
+    .btn-ghost { display: inline-block; margin-top: 14px; padding: 11px 20px; border-radius: 10px; background: transparent; color: #f8fafc; border: 1px solid #475569; font-weight: 700; font-size: 14.5px; text-decoration: none; }
+    .btn-ghost:hover { border-color: #34d399; color: #34d399; text-decoration: none; }
+    .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin: 22px 0 8px; }
     a { color: #34d399; text-decoration: none; }
     a:hover { text-decoration: underline; }
   </style>
@@ -37,6 +40,10 @@
     <span class="pill">CHROME EXTENSION · 100% LOCAL SELF-AUDIT</span>
     <h1>Ship Lovable &amp; Supabase Apps <span>Without Data Leaks</span></h1>
     <p class="lead">RLSCheck is a local-first Chrome extension for developers and founders to self-audit Lovable, Next.js, and Supabase web applications before launch—catching leaked keys, exposed RLS tables, and missing policies in seconds.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://chromewebstore.google.com/detail/ddlokjegpajonkakkccfejdbdkcopllh" target="_blank" rel="noopener noreferrer">Add to Chrome — Free &rarr;</a>
+      <a class="btn-ghost" href="https://www.creem.io/product/prod_6gQXuvaiSqtKcT66rakiWP" target="_blank" rel="noopener noreferrer">Get Pro Lifetime ($19)</a>
+    </div>
 
     <div class="grid">
       <div class="card">
@@ -82,6 +89,7 @@
     <footer>
       <span>&copy; 2026 RLSCheck by MapleTools. All rights reserved.</span>
       <div class="links">
+        <a href="./tallyzip/">TallyZip</a>
         <a href="mailto:support@mapletools.online">support@mapletools.online</a>
         <a href="./privacy.html">Privacy Policy</a>
         <a href="./terms.html">Terms &amp; Refund Policy</a>
