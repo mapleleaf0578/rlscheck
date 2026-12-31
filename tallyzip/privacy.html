@@ -17,16 +17,17 @@
   <div class="card">
     <span class="badge">Zero OAuth · 100% Local Processing</span>
     <h1>Privacy Policy for TallyZip</h1>
-    <p><strong>Last Updated:</strong> December 30, 2026</p>
+    <p><strong>Last Updated:</strong> December 31, 2026</p>
 
     <h2>1. Summary</h2>
-    <p>TallyZip operates strictly locally inside your browser. We never request Google OAuth access to your Gmail account, and we never collect, log, store, transmit, or sell your emails, attachments, financial amounts, or browsing history.</p>
+    <p>TallyZip operates strictly locally inside your browser Side Panel. We never request Google OAuth access to your Gmail account, and we never collect, log, store, transmit, or sell your emails, attachments, financial amounts, or browsing history.</p>
 
     <h2>2. How Data Is Handled</h2>
     <ul>
-      <li><strong>Active Gmail Inspection (100% Local):</strong> Only when you click "Scan Active Gmail Tab", TallyZip reads the visible or checked email rows in your active <code>mail.google.com</code> tab and fetches Gmail's same-origin print view and attachment files locally inside your browser memory to build your ZIP, CSV, PDF binder, or Excel (.xlsx) download. Nothing is uploaded to any developer or third-party server.</li>
-      <li><strong>Local Storage Only:</strong> Your temporary scanned session edits stay strictly in browser RAM (<code>chrome.storage.session</code>, cleared when you close the browser), and temporary receipt binder data plus your optional Pro license state are stored strictly in your browser's local storage (<code>chrome.storage.local</code>).</li>
-      <li><strong>Optional Pro License Verification:</strong> If you activate a TallyZip Pro license key, only the license key string and a generic platform label (e.g., <code>TallyZip-macOS</code>) are sent directly to our payment partner, <a href="https://www.creem.io/privacy" target="_blank" rel="noopener noreferrer">Creem</a> (<code>https://api.creem.io</code>), strictly to validate your purchase.</li>
+      <li><strong>Active Gmail Inspection &amp; Local PDF Text Recovery (100% Local):</strong> Only when you click "Scan Page" or "Scan All Pages", TallyZip reads the visible or checked email rows in your active <code>mail.google.com</code> tab and fetches Gmail's same-origin print view and attachment files locally inside your browser memory (including local PDF text-layer parsing when an email body omits the total) to build your ZIP, CSV, PDF binder, Excel (.xlsx), or direct local folder export. Nothing is uploaded to any developer or third-party server.</li>
+      <li><strong>Optional Local Folder Saving:</strong> When you click "Save Folder", your browser's native File System Access picker asks you to select a local folder on your device so TallyZip can write your exported files directly to disk. TallyZip never accesses any folder you do not explicitly choose.</li>
+      <li><strong>Local Storage Only:</strong> Your temporary scanned session edits stay strictly in browser RAM (<code>chrome.storage.session</code>, cleared when you close the browser), and temporary receipt binder data, local export count, plus your optional Pro license state are stored strictly in your browser's local storage (<code>chrome.storage.local</code>).</li>
+      <li><strong>Optional Pro License Verification:</strong> If you activate a TallyZip 30-Day Tax Pass or Pro Lifetime license key, only the license key string and a generic platform label (e.g., <code>TallyZip-macOS</code>) are sent directly to our payment partner, <a href="https://www.creem.io/privacy" target="_blank" rel="noopener noreferrer">Creem</a> (<code>https://api.creem.io</code>), strictly to validate your purchase.</li>
     </ul>
 
     <h2>3. Zero Analytics, Tracking, or Remote Code</h2>
