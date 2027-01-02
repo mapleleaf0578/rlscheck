@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — SheetTidy for Google Sheets™</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; line-height: 1.65; color: #141413; background: #f7f6f2; }
+    .card { background: #fff; border: 1px solid #d5d2c8; border-radius: 6px; padding: 36px; }
+    h1 { color: #141413; margin-top: 0; letter-spacing: -0.025em; }
+    h2 { color: #141413; margin-top: 28px; font-size: 1.12rem; border-top: 1px solid #eae7df; padding-top: 18px; }
+    .callout { background: #fef7e0; border: 1px solid #f6c94c; border-left: 3px solid #d97706; border-radius: 4px; padding: 14px 16px; margin: 14px 0; }
+    .callout strong { color: #8a5300; }
+    code { font-family: "SF Mono", ui-monospace, Menlo, monospace; background: #f1efe9; padding: 2px 5px; border-radius: 3px; font-size: 0.88em; }
+    a { color: #137333; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>SheetTidy Support &amp; FAQ</h1>
+    <p>Need help? Email <a href="mailto:support@mapletools.online">support@mapletools.online</a> — we typically respond within 24 hours.</p>
+
+    <h2 id="install">1. How do I open SheetTidy after installing?</h2>
+    <p>Open any Google Sheet, wait 2–3 seconds for the toolbar to finish loading, then click <strong>Extensions → SheetTidy → Open SheetTidy Toolkit</strong>. The 5-in-1 sidebar will slide open on the right side of your spreadsheet.</p>
+
+    <h2 id="multi-account">2. Sidebar won't load or shows an authorization error? (Multiple Google Accounts)</h2>
+    <div class="callout">
+      <strong>Known Google Sheets Platform Limitation:</strong> If you are signed into multiple Google accounts inside the same Chrome browser window (for example, a personal Gmail as account #0 and a work Google Workspace account as account #1), Google Apps Script sidebars may route requests through your default account and fail to authorize.
+    </div>
+    <p><strong>10-Second Fix:</strong></p>
+    <ol>
+      <li>Click your Chrome profile avatar in the top-right corner of Chrome and create a dedicated <strong>Chrome Profile</strong> signed into just that one Google account (recommended), <em>or</em></li>
+      <li>Open a Chrome <strong>Incognito Window</strong> (<code>Cmd+Shift+N</code> / <code>Ctrl+Shift+N</code>) and sign in to only the Google account that owns the spreadsheet.</li>
+    </ol>
+
+    <h2>3. How do I undo an operation or restore a backup?</h2>
+    <p>By default, SheetTidy creates a timestamped backup tab named <code>_Backup_&lt;TabName&gt;_YYYYMMDD_HHMM</code> right inside your workbook before applying Dedupe or Scrub changes. To restore, simply delete or rename the modified tab and rename the <code>_Backup_...</code> tab back to the original name.</p>
+
+    <h2>4. Why can't SheetTidy combine tabs from a different Google Drive file?</h2>
+    <p>By design, SheetTidy strictly requests only <code>spreadsheets.currentonly</code> so it never asks for access to all files in your Google Drive. To compare or combine data from another spreadsheet, right-click that tab in the other file → <strong>Copy to → Existing spreadsheet</strong>, then click the <strong>↻ Refresh</strong> icon in SheetTidy.</p>
+
+    <h2>5. How do I move my Pro license key to a new Google account?</h2>
+    <p>Click the <strong>★ Pro Lifetime</strong> pill in the top-right corner of the SheetTidy sidebar → click <strong>Deactivate on This Account</strong> to release the activation slot, then paste your key in the new account.</p>
+
+    <p style="margin-top:32px;"><a href="./index.html">← Back to SheetTidy Home</a> &nbsp;|&nbsp; <a href="./privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="./terms.html">Terms</a></p>
+  </div>
+</body>
+</html>

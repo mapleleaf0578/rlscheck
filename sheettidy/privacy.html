@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SheetTidy for Google Sheets™</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; line-height: 1.65; color: #141413; background: #f7f6f2; }
+    .card { background: #fff; border: 1px solid #d5d2c8; border-radius: 6px; padding: 36px; }
+    h1 { color: #141413; margin-top: 0; letter-spacing: -0.025em; }
+    h2 { color: #141413; margin-top: 28px; font-size: 1.12rem; border-top: 1px solid #eae7df; padding-top: 18px; }
+    .badge { display: inline-block; font-family: "SF Mono", ui-monospace, Menlo, monospace; background: #e6f4ea; color: #0d5525; border: 1px solid #a8dab5; padding: 3px 9px; border-radius: 4px; font-size: 0.78rem; font-weight: 700; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    code { font-family: "SF Mono", ui-monospace, Menlo, monospace; background: #f1efe9; padding: 2px 5px; border-radius: 3px; font-size: 0.88em; }
+    .notice { background: #faf9f6; border: 1px solid #d5d2c8; border-left: 3px solid #137333; padding: 14px 16px; border-radius: 4px; margin: 16px 0; }
+    a { color: #137333; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Current-Sheet Only · Zero External Servers</span>
+    <h1>Privacy Policy for SheetTidy</h1>
+    <p><strong>Developer:</strong> MapleTools (Min Lei) &nbsp;|&nbsp; <strong>Last Updated:</strong> January 2, 2027</p>
+
+    <h2>1. Summary</h2>
+    <p>SheetTidy is a Google Sheets™ Editor Add-on built with least-privilege privacy from day one. All spreadsheet reading, deduplication, comparison, merging, splitting, and scrubbing run exclusively inside Google's Apps Script runtime on your currently open spreadsheet. We operate <strong>zero backend servers</strong> and never collect, store, transmit, sell, or train AI/ML models on your spreadsheet data.</p>
+
+    <h2>2. Google OAuth Scopes Requested (Minimal &amp; Non-Sensitive)</h2>
+    <p>SheetTidy strictly requests only two non-sensitive Google Apps Script scopes:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — Grants read and write access <strong>exclusively to the single Google Sheet currently open</strong> when you invoke SheetTidy. SheetTidy cannot view, list, or access any other files in your Google Drive.</li>
+      <li><code>https://www.googleapis.com/auth/script.container.ui</code> — Allows SheetTidy to render its 300px sidebar user interface and menu items inside Google Sheets.</li>
+    </ul>
+    <p>SheetTidy does <strong>not</strong> request Google Drive scopes, Gmail scopes, user email scopes (<code>userinfo.email</code>), or Apps Script external network scopes (<code>script.external_request</code>).</p>
+
+    <h2>3. Google API Services User Data Policy (Limited Use Compliance)</h2>
+    <div class="notice">
+      SheetTidy's use and transfer to any other app of information received from Google APIs will adhere to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+      including the <strong>Limited Use</strong> requirements.
+    </div>
+    <ul>
+      <li>Spreadsheet contents are accessed solely in memory to perform the user-requested action (preview, dedupe, merge, compare, combine, split, scrub, or create a local <code>_Backup</code> tab inside the same spreadsheet).</li>
+      <li>No spreadsheet data is ever transmitted outside Google's infrastructure to MapleTools or any third party.</li>
+      <li>We do not use Google Workspace API data to develop, improve, or train generalized artificial intelligence (AI) or machine learning (ML) models.</li>
+    </ul>
+
+    <h2>4. Optional Pro License Verification</h2>
+    <p>If you voluntarily purchase a SheetTidy Pro Lifetime or Team Pack license and enter your license key in the sidebar:</p>
+    <ul>
+      <li>Only the license key string and a randomly generated anonymous instance identifier (e.g., <code>SheetTidy-GS-a1b2c3d4e5f6</code>) are sent directly from your browser sidebar to our Merchant of Record, <a href="https://www.creem.io/privacy" target="_blank" rel="noopener noreferrer">Creem</a> (<code>https://api.creem.io</code>), strictly to activate, validate, or deactivate your license.</li>
+      <li>Your validated license state (key, anonymous instance ID, plan type, and last validation timestamp) is stored privately in your own Google Apps Script <code>PropertiesService.getUserProperties()</code> container so your Pro status persists across your spreadsheets without requiring your email address.</li>
+    </ul>
+
+    <h2>5. Zero Analytics, Ads, or Tracking</h2>
+    <p>SheetTidy contains zero third-party analytics SDKs, zero advertising trackers, zero cookies set by MapleTools, and zero externally hosted scripts or stylesheets.</p>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>Because MapleTools stores zero user spreadsheet data on external servers, there is no remote user data to retain. You may clear your stored Pro license key at any time by clicking <em>Deactivate on This Account</em> inside the SheetTidy License panel or by uninstalling SheetTidy from Google Workspace Marketplace.</p>
+
+    <h2>7. Contact</h2>
+    <p>For privacy questions or data inquiries, please contact <a href="mailto:support@mapletools.online">support@mapletools.online</a> or visit <a href="./index.html">SheetTidy Home</a>.</p>
+  </div>
+</body>
+</html>
